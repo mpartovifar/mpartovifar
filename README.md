@@ -1,16 +1,15 @@
-## Hi there 👋
+**Full-Stack Developer** connecting systems with the people who use them.
 
-<!--
-**mpartovifar/mpartovifar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Experience at a Red Hat partner and in UX research consulting since 2020
+- Self-taught through hands-on work and the open-source community, not a traditional academic route
 
-Here are some ideas to get you started:
+**Recent projects**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My commercial work is not public, so the projects shared here come from learning new methods and technologies.
+
+- [The Price of Calm](https://github.com/mpartovifar/the-price-of-calm)
+- [Fairnight](https://github.com/mpartovifar/fairnight)
+
+**Languages**
+
+Persian (native) · English (C2) · Spanish (B1) · Arabic and Russian (limited)
