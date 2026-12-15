@@ -1,7 +1,4 @@
-**Full-Stack Developer** connecting systems with the people who use them.
-
-- Experience at a Red Hat partner and in UX research consulting since 2020
-- Self-taught through hands-on work and the open-source community, not a traditional academic route
+- Connecting systems with the people who use them.
 
 **Recent projects**
 
