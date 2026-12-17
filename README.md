@@ -1,10 +1,10 @@
-**Connecting systems with the people who use them.**
+**Systeme mit den Menschen verbinden, die sie nutzen.**
 
-My commercial work is not public. The projects below come from independent study of new methods and technologies.
+Meine kommerzielle Arbeit ist nicht öffentlich. Die folgenden Projekte stammen aus dem eigenständigen Studium neuer Methoden und Technologien.
 
-**Selected projects**
+**Ausgewählte Projekte**
 
 **The Price of Calm**
-A pre-registered study of Inditex and PDD Holdings, the owner of Temu, tested across four rounds, a holdout period and a ten-firm panel.
-[Code](https://github.com/mpartovifar/the-price-of-calm) · [Paper](https://doi.org/10.5281/zenodo.24642248) · [Review](https://aiquantforge.com/articles/the-price-of-calm-supply-chain-proximity-seasonality-and-risk-in-listed-fashion)
+Eine präregistrierte Studie zu Inditex und PDD Holdings, dem Mutterkonzern von Temu, getestet in vier Runden, einem Holdout-Zeitraum und einem Panel aus zehn Unternehmen.
+[Code](https://github.com/mpartovifar/the-price-of-calm) · [Paper](https://doi.org/10.5281/zenodo.24642248) · [Besprechung](https://aiquantforge.com/articles/the-price-of-calm-supply-chain-proximity-seasonality-and-risk-in-listed-fashion)
 
